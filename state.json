@@ -3,11 +3,11 @@
   "products": {
     "grudzien-26": {
       "available": true,
-      "observed_at": "2026-12-03T18:45:44+00:00"
+      "observed_at": "2026-12-04T09:49:43+00:00"
     },
     "grudzien-29": {
       "available": true,
-      "observed_at": "2026-12-03T18:45:46+00:00"
+      "observed_at": "2026-12-04T09:49:45+00:00"
     }
   },
   "failures": {}
